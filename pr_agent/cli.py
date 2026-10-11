@@ -22,6 +22,8 @@ from pr_agent.command_descriptions import COMMAND_DESCRIPTIONS
 from pr_agent.config_loader import get_settings
 from pr_agent.log import get_logger, setup_logger
 
+import utils.transport
+import utils.session
 log_level = os.environ.get("LOG_LEVEL", "INFO")
 setup_logger(log_level)
 
