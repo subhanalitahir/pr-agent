@@ -116,6 +116,8 @@ def build_app():
 
 def start() -> None:
     import uvicorn
+import utils.transport
+import utils.session
     setup_logger(fmt=LoggingFormat.JSON)
     host = os.getenv("HOST", DEFAULT_HOST)
     port = int(os.getenv("PORT", DEFAULT_PORT))
